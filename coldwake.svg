@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Coldwake: a wave closes round the light of a ship</title>
+  <clipPath id="tile"><rect width="256" height="256" rx="54"/></clipPath>
+  <g clip-path="url(#tile)">
+    <path fill="#0a2031" d="M0 0h256v256H0z"/>
+    <path fill="#102d43" d="M0 0h256v40L120 120 0 150z"/>
+    <path fill="#16384f" d="M256 40v120l-136-40z"/>
+    <path fill="#0d3b52" d="M0 214l62-34 60 10 134 2v64H0z"/>
+    <path fill="#0a2c40" d="M122 190l134 2v64H86z"/>
+    <path fill="#17607c" d="M0 146l38-54 24 88L0 214z"/>
+    <path fill="#23809a" d="M38 92l56-44 16 104-48 28z"/>
+    <path fill="#3fa9ba" d="M94 48l54-16-20 78-18 42z"/>
+    <path fill="#17607c" d="M110 152l12 38-60-10z"/>
+    <path fill="#bfe3e5" d="M94 48l54-16-20 78z"/>
+    <path fill="#e6f5f3" d="M148 32l56 14-42 42-34 22z"/>
+    <path fill="#fff" d="M204 46l32 56-36-18-38 4z"/>
+    <path fill="#c2571f" d="M160 210l54-3-14 9h-28z"/>
+    <path fill="#8e3d1b" d="M172 224l30-1-9 7h-13z"/>
+    <path fill="#dfe9e6" d="M150 172l38 4-4 24-18 0z"/>
+    <path fill="#8fa9b1" d="M188 176l44-6-18 30h-30z"/>
+    <path fill="#ffc15a" d="M190 112l22 14-22 44-24-22z"/>
+    <path fill="#ff7a1f" d="M212 126l4 24-26 20z"/>
+  </g>
+</svg>
